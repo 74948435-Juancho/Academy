@@ -1,0 +1,229 @@
+<!--AUTO: {JUAN MANUEL PEREA BAYONA}
+CODIGO UC: 74948435
+NRC:31201
+COLOR FIRMA:#18EE5E
+FECHA:01/05/2026
+DECLARACION: codigo escrito integramente por mi  en VS code sin IA-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>index</title>
+
+    <style>
+        
+        :root{
+            --color-firma:#18EE5E;
+            --segundo-color:#00b4ff;
+            --tercer-color:#7a5cff;
+            --cuarto-color:#0d1117;  }
+     
+
+        body{
+            margin: 0;
+            padding: 0;
+            background: var(--cuarto-color);
+            color: var(--tercer-color);
+            
+        }
+        .site-header{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            
+        }
+        .logo{
+            margin: 30px;
+            padding: 5px;
+            font-family:"Montserrat",sans-serif;
+            font-weight: 600;
+            color:var(--color-firma);
+            text-decoration: none;
+        }
+        .navegacion-a{ text-decoration: none;}
+        .hero{ 
+            margin: 0;
+            padding: 0;
+            padding-left: 80px;
+            background-image: url("img/Logo/hero-image-2.png");
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+
+            min-height: 60vh;
+            width: 100%;
+
+            display:flex ;
+            flex-direction: column;
+            justify-content: center;
+            align-items: flex-start;
+            
+        }
+       .text-style{ 
+         
+         display: flex;
+         flex-direction: column;
+         justify-content: center;
+         align-items: center; 
+        }
+         .title{
+            margin-left: 30px;
+         }
+        .tarjetas{
+            display: flex;
+            gap: 30px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+        .card{
+           width: 100%;
+           max-width: 400px;
+           min-height: 400px;
+           display: flex;
+           flex-direction: column;
+           
+           
+        }
+        .card-thumb{
+            height: 300px;
+            overflow: hidden;
+            background-color: var(--segundo-color);
+        }
+        .card-thumb img{
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .footer{
+            background-color: #222;
+            color: white;
+            padding: 30px;
+            
+        }
+        .contenedor{
+            display:flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            
+        }
+        .footer-links{
+            list-style: none;
+            display: flex;
+            gap: 15px;
+            padding:0;
+            margin:0;
+        }
+        .footer-links a{
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        .footer-links li {
+            margin-bottom: 10px;
+        }
+        .footer-links a{
+            color:white;
+            text-decoration: none;
+        }
+        .footer-links a:hover{
+            color:#00bfff;
+        }
+        .copyright{
+        text-align: center;
+        margin-top: 20px;
+        }
+
+
+
+    </style>
+ 
+</head>
+
+<body>
+    <header class="site-header">
+    <a class="logo" href="index.html" >
+        <h1><span style="color:white">Pixel</span>Byte</h1>
+    </a>
+        <nav class ="navegacion">
+            <a class="navegacion-a" href="index.html">INICIO</a>
+            <a class="navegacion-a" href="cursos.html">CURSOS</a>
+            <a class="navegacion-a" href="inscripcion.html">INSCRIPCIÓN</a>
+            <a class="navegacion-a" href="nosotros.html">NOSOTROS</a>
+        </nav> 
+    </header> 
+
+    <section class="hero"> 
+                <div class="text-style">
+                <h2>Academia PixelByte</h2>
+                <p> Experiencia del futuro en Academia PixelByte</p>
+                <button class="call-action">Comenzar</button>
+                </div>
+    </section>    
+    <main>
+        <h2 class="title">¿Por que PixelByte? </h2>
+          <section class="tarjetas">  
+
+            <div class="card">
+                <div class="card-thumb">
+                    <img src="./img/Tarjetas/academico.jpg" alt="thumbnail 1">
+                </div>
+                <div class="card-info">
+                    <h3>Calidad Academica</h3>
+                    <p>Es un área de servicios con la que contribuimos a lograr una educación de calidad, 
+                        a través de la construcción e implementación de un modelo educativo basado en principios 
+                        para alcanzar la excelencia profesional.</p>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-thumb">
+                    <img src="./img/Tarjetas/empleabilidad.jpg" alt="thumbnail 2">
+                </div>
+                <div class="card-info">
+                    <h3>Empleabilidad</h3>
+                    <p>Desde el primer ciclo y hasta después de egresar, te conectamos con empresas a través de diversos servicios 
+                        y experiencias de empleabilidad que te permitirán obtener prácticas y 
+                        empleo nacional e internacional, con el propósito de que puedas progresar en corto tiempo.</p>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-thumb">
+                    <img src="./img/Tarjetas/certificacion.png" alt="thumbnail 3">
+                </div>
+                <div class="card-info">
+                    <h3>Historia y Premios</h3>
+                    <p>PixelAcademy inicia sus actividades en el año 1983 con la finalidad de presentar un proyecto 
+                        alternativo de formación superior en el campo de la Computación e Informática;
+                         hoy PixelAcademy es el Primer Centro Autorizado de Enseñanza en el Perú.</p>
+                </div>
+            </div>
+        </section>    
+     
+
+    </main>
+<footer class="footer">
+    <div class="contenedor">
+        <div class="contactos">
+            <p>Telf: 999 999 999</p>
+            <p>Email:pixelbyte@hotmail.com</p>
+        </div>
+
+        <div class="footer-links">
+            <ul>
+                <li><a href="https://www.facebook.com">FACEBOOK</a></li>
+                <li><a href="https://www.instagram.com">INSTAGRAM</a></li>
+            </ul>
+        </div>
+    </div>
+    <div> 
+        <p class="copyright">© 2026 PixelByte. Todos los derechos reservados.</p>
+
+    </div>
+    
+</footer>
+</body>
+
+
+</html>

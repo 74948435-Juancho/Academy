@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <header class="site-header">
+    <nav class ="navegacion">
+            <a href="index.html">INICIO</a>
+            <a href="cursos.html">CURSOS</a>
+            <a href="inscripcion.html">INSCRIPCIÓN</a>
+            <a href="nosotros.html">NOSOTROS</a>
+        </nav> 
+    </header> 
+    <form>
+
+    <!-- FIELDSET 1 -->
+    <fieldset>
+        <legend>Datos Personales</legend>
+
+        <label for="nombre">Nombre</label>
+        <input 
+            type="text" 
+            id="nombre" 
+            name="nombre" 
+            placeholder="Ingresa tu nombre"
+            required
+            minlength="3"
+        >
+
+        <label for="email">Correo electrónico</label>
+        <input 
+            type="email" 
+            id="email" 
+            name="email"
+            placeholder="ejemplo@gmail.com"
+            required
+        >
+
+        <label for="telefono">Teléfono</label>
+        <input 
+            type="tel" 
+            id="telefono" 
+            name="telefono"
+            placeholder="987654321"
+            required
+            pattern="[0-9]{9}"
+        >
+
+        <label for="fecha">Fecha de nacimiento</label>
+        <input 
+            type="date" 
+            id="fecha" 
+            name="fecha"
+            required
+        >
+
+    </fieldset>
+
+    <!-- FIELDSET 2 -->
+    <fieldset>
+        <legend>Curso e Interés</legend>
+
+        <label for="curso">Selecciona un curso</label>
+        <select id="curso" name="curso" required>
+            <option value="">-- Elige una opción --</option>
+            <option>HTML y CSS</option>
+            <option>JavaScript</option>
+            <option>Python</option>
+            <option>Diseño Web</option>
+        </select>
+
+        <label for="comentarios">Comentarios</label>
+        <textarea 
+            id="comentarios" 
+            name="comentarios"
+            placeholder="Escribe tus comentarios..."
+            required
+            minlength="10"
+        ></textarea>
+
+    </fieldset>
+
+    <button type="submit">Enviar</button>
+
+</form>
+
+</body>
+</html>
